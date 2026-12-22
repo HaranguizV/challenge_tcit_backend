@@ -1,0 +1,20 @@
+### Listar
+GET http://localhost:3000/api/posts
+
+### Crear
+POST http://localhost:3000/api/posts
+Content-Type: application/json
+
+{ "name": "Post 1", "description": "Post de prueba 1" }
+
+### Obtener uno
+GET http://localhost:3000/api/posts/1
+
+### Actualizar
+PUT http://localhost:3000/api/posts/1
+Content-Type: application/json
+
+{ "name": "Post 1 edit", "description": "Post de prueba 1 edit" }
+
+### Eliminar
+DELETE http://localhost:3000/api/posts/1
